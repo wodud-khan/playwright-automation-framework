@@ -1,4 +1,4 @@
-FROM postgres:17.11-alpine3.24 AS database
+FROM postgres:17.12-alpine3.24 AS database
 
 # Start PostgreSQL directly as its service user; no root-switching helper is needed.
 RUN apk upgrade --no-cache && rm /usr/local/bin/gosu
