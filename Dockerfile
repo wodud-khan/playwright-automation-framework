@@ -6,7 +6,7 @@ USER postgres
 
 FROM ghcr.io/astral-sh/uv:0.13.5 AS uv-bin
 
-FROM python:3.12.15-alpine3.24 AS app
+FROM python:3.12.16-alpine3.24 AS app
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
